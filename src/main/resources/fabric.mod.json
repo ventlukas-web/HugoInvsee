@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "hugoinvsee",
+  "version": "${version}",
+  "name": "HugoInvSee",
+  "description": "Taste drücken, Spieler anschauen -> /invsee <Name>. Für HugoSMP.",
+  "authors": ["6po"],
+  "license": "All-Rights-Reserved",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["net.hugoinvsee.HugoInvSeeClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "fabric-api": "*",
+    "minecraft": "~1.21.11",
+    "java": ">=21"
+  }
+}
